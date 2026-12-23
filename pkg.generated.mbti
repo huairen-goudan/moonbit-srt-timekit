@@ -1,0 +1,37 @@
+// Generated file, DON'T EDIT IT
+package "huairen-goudan/moonbit-srt-timekit"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn find_cue_at(Array[Cue], Int32) -> Int32
+
+pub fn format_timestamp(Int32) -> String
+
+pub fn parse_srt(String) -> Array[Cue]
+
+pub fn parse_timestamp(String) -> Int32
+
+pub fn render_srt(Array[Cue]) -> String
+
+pub fn shift_cues(Array[Cue], Int32) -> Array[Cue]
+
+pub fn total_duration_ms(Array[Cue]) -> Int32
+
+pub fn validate_cues(Array[Cue]) -> Array[String]
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) struct Cue {
+  start_ms : Int32
+  end_ms : Int32
+  text : String
+}
+
+// Type aliases
+
+// Traits
